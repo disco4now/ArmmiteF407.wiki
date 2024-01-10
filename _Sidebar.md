@@ -1,4 +1,4 @@
-[MMBASIC](https://github.com/disco4now/ArmmiteF407/wiki)
+[MMBASIC Index](../wiki/page-two)
 
 GCB
 
