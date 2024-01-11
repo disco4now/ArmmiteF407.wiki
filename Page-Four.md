@@ -5,3 +5,9 @@
 # Page Four Part C
 
 # Page Four Part D
+
+| Heading 1      | Heading 2  .....................................                |......................................Heading 3          |
+|---             |:---:                         |:-----|
+| Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        |
+| Row 2 Col 1    | :::                        | Row 2 Col 3        |
+| Row 3 Col 1    | :::                        | Row 2 Col 3        |
